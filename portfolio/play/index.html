@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play chess and explore Amogh Dandotiya's portfolio.">
+  <title>Play | Amogh Dandotiya</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script type="module" src="chess.js"></script>
+  <script defer src="chat.js"></script>
+</head>
+<body class="secondary-page">
+  <main class="shell play-page">
+    <a class="button" href="../index.html">&#8592; Back to portfolio</a>
+    <h1>Let’s play<span>.</span></h1>
+    <div class="play-grid">
+      <section class="play-panel play-chat" aria-labelledby="chat-title">
+        <header><h2 id="chat-title">Talk with me</h2><p>Ask about Amogh’s projects or experience.</p></header>
+        <div id="chat-log" role="log" aria-label="Chat messages"><p>Hey, I’m Amogh’s portfolio assistant. Try “What is AuthForge?”</p></div>
+        <form id="chat-form">
+          <input aria-label="Message" id="chat-input" maxlength="240" placeholder="Ask about my work" required>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+      <section class="play-panel chess-panel" aria-labelledby="chess-title">
+        <header><h2 id="chess-title">Chess</h2><p>Play White against a casual computer opponent.</p></header>
+        <p id="chess-status" role="status">Loading chess…</p>
+        <div class="chess-board" id="board" aria-label="Chessboard"></div>
+        <div id="promotion" hidden>
+          <p>Choose a promotion piece.</p>
+          <button type="button" data-promote="q">Queen</button>
+          <button type="button" data-promote="r">Rook</button>
+          <button type="button" data-promote="b">Bishop</button>
+          <button type="button" data-promote="n">Knight</button>
+        </div>
+      </section>
+      <section class="play-panel moves-panel" aria-labelledby="moves-title">
+        <header><h2 id="moves-title">Moves</h2></header>
+        <ol id="moves" aria-label="Move history"></ol>
+        <button id="new-game" type="button" disabled>New game</button>
+        <button id="flip-board" type="button" disabled>Flip board</button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

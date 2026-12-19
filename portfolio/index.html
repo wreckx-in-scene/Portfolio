@@ -1,82 +1,359 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Amogh Dandotiya — backend engineer and systems builder." />
-    <title>Amogh Dandotiya — Backend Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="polish.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <nav class="nav shell" aria-label="Primary navigation">
-        <a class="brand" href="#home">AMOGH<span>.SYS</span></a>
-        <div class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-        <div class="nav-actions"><button id="theme-toggle" type="button" aria-label="Toggle colour theme">☼</button><a class="resume" href="assets/Amogh-Dandotiya-Resume.pdf" download>Resume</a></div>
-      </nav>
-    </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Amogh Dandotiya builds backend systems, identity platforms, packet engines, and distributed infrastructure.">
+  <meta name="theme-color" content="#0b080c">
+  <title>Amogh Dandotiya | Backend &amp; Systems Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=35">
+  <style>
+    .mascot-stage {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      perspective: 900px;
+      pointer-events: none;
+    }
+    .mascot-clip {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: min(200%, 1100px);
+      aspect-ratio: 16 / 9;
+      height: auto;
+      max-height: 92%;
+      object-fit: contain;
+      object-position: center bottom;
+      transform: translate3d(-50%, 0, 0);
+      transform-origin: center 65%;
+      will-change: transform, opacity;
+      filter: drop-shadow(0 28px 46px rgba(9, 6, 16, 0.65));
+      -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+      mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+    }
+    .mascot-clip--desk {
+      width: min(112%, 1080px);
+      opacity: 0;
+      -webkit-mask-image: linear-gradient(to bottom, #000 88%, transparent 100%),
+                          linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(to bottom, #000 88%, transparent 100%),
+                  linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%);
+      mask-composite: intersect;
+    }
+    .scene.is-video-ready .mascot-fallback {
+      opacity: 0;
+      visibility: hidden;
+    }
+  </style>
+  <script defer src="cursor.js?v=4"></script>
+  <script defer src="hero-mascot.js?v=35"></script>
+</head>
+<body>
+  <span class="portfolio-cursor" aria-hidden="true"></span>
+  <div class="ambient-glow-right" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <main id="home">
-      <section class="hero shell">
-        <div class="hero-copy reveal">
-          <p class="system-tag">{Backend Engineer}</p>
-          <h1>Hi,<br />I’m<br /><span>Amogh.</span></h1>
-          <p class="intro">Computer Science student at IIIT Kalyani. I build secure, reliable backend systems—from identity platforms to distributed payment infrastructure.</p>
-          <div class="hero-buttons"><a class="button solid" href="#projects">View my work →</a><a class="button" href="#contact">Get in touch</a></div>
-          <div class="hero-socials">
-            <a href="https://github.com/wreckx-in-scene" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.54 1.04 1.54 1.04.9 1.54 2.35 1.09 2.92.83.09-.65.35-1.1.63-1.35-2.22-.25-4.56-1.11-4.56-4.95 0-1.1.39-2 1.03-2.71-.1-.25-.45-1.28.1-2.67 0 0 .84-.27 2.75 1.03A9.5 9.5 0 0 1 12 6.8c.85 0 1.7.11 2.5.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.39.2 2.42.1 2.67.64.7 1.03 1.61 1.03 2.71 0 3.85-2.35 4.7-4.58 4.94.36.31.68.9.68 1.82v2.76c0 .27.18.59.69.48A10 10 0 0 0 12 2Z"/></svg></a>
-            <a href="https://www.linkedin.com/in/amogh-dandotiya-b42566289" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5H3.2V21h3.3V8.5ZM4.85 3A1.92 1.92 0 1 0 4.9 6.84 1.92 1.92 0 0 0 4.85 3ZM21 13.84c0-3.77-2.01-5.52-4.7-5.52-2.17 0-3.14 1.2-3.68 2.04V8.5H9.3V21h3.32v-6.19c0-1.63.31-3.21 2.33-3.21 1.99 0 2.02 1.86 2.02 3.31V21H21v-7.16Z"/></svg></a>
-            <a href="mailto:amoghdandotiya123@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3V5Zm2 2v.51l7 5.14 7-5.14V7H5Zm14 10v-7.02l-7 5.14-7-5.14V17h14Z"/></svg></a>
+  <header class="shell site-header" id="home">
+    <a class="brand" href="#home" aria-label="Amogh Dandotiya home">AD<span>.</span></a>
+    <nav aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="profile-dock">
+    <nav class="profile-socials" aria-label="Social and coding profiles">
+      <a href="https://github.com/wreckx-in-scene" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/amogh-dandotiya-b42566289" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.48 2.48 0 1 0 0 4.96 2.48 2.48 0 0 0 0-4.96ZM3 9h4v12H3V9Zm7 0h3.8v1.64h.05c.53-.99 1.83-2.04 3.77-2.04 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94V21h-4V9Z"/></svg>
+      </a>
+      <a href="https://leetcode.com/u/wreckx_26/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" title="LeetCode">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M13.48 2.45a1.1 1.1 0 0 1 1.56 0l1.15 1.15a1.1 1.1 0 0 1 0 1.55l-1.92 1.92 4.1 4.1a1.1 1.1 0 0 1 0 1.56l-1.15 1.15a1.1 1.1 0 0 1-1.56 0l-4.1-4.1-3.17 3.17c-.96.96-.96 2.52 0 3.48l2.58 2.58c.96.96 2.52.96 3.48 0l2.9-2.9a1.1 1.1 0 0 1 1.56 1.55l-2.9 2.9a4.66 4.66 0 0 1-6.59 0l-2.58-2.58a4.66 4.66 0 0 1 0-6.59l7.64-7.64Zm-2.36 9.33h9.03a1.1 1.1 0 1 1 0 2.2h-9.03a1.1 1.1 0 1 1 0-2.2Z"/></svg>
+      </a>
+      <a href="https://codeforces.com/profile/wreckx_26" target="_blank" rel="noopener noreferrer" aria-label="Codeforces" title="Codeforces">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><rect x="2.5" y="9" width="4.8" height="12" rx="1.2"/><rect x="9.6" y="3" width="4.8" height="18" rx="1.2"/><rect x="16.7" y="11.5" width="4.8" height="9.5" rx="1.2"/></svg>
+      </a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=amoghdandotiya123@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Compose email in Gmail" title="Email me (Gmail)">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.24-8 5.01-8-5.01V6l8 5 8-5v2.24Z"/></svg>
+      </a>
+    </nav>
+    <a class="profile-resume" href="assets/Amogh_Dandotiya_V.pdf" download>R&eacute;sum&eacute; <span aria-hidden="true">&#8595;</span></a>
+  </div>
+
+  <main id="main">
+    <div class="hero-sequence">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Hello, I’m</p>
+          <h1 id="hero-title">Amogh<br>Dandotiya<span>.</span></h1>
+          <a class="button" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="scene" aria-hidden="true">
+          <img class="mascot-fallback" src="assets/amogh-mascot-closeup.png" alt="">
+          <div class="mascot-stage"></div>
+        </div>
+        <div class="hero-role">
+          <p class="eyebrow">I build</p>
+          <p class="role"><span>Backend systems</span><span>Distributed infrastructure</span></p>
+        </div>
+        <section class="hero-about" aria-labelledby="about-title">
+          <span id="about" class="section-anchor" aria-hidden="true"></span>
+          <h2 id="about-title">About me</h2>
+          <p>I study Computer Science &amp; Engineering at IIIT Kalyani and focus on the engineering beneath digital products — scalable backend services, low-level systems software, data pipelines, and developer-facing infrastructure.</p>
+          <p>I care deeply about correctness under load and failure: clean service boundaries, strong isolation, predictable concurrency, and software thoroughly verified with automated testing, sanitizers, and observability.</p>
+          <p class="hero-quote">&ldquo;Quiet on the surface. Resilient underneath.&rdquo;</p>
+        </section>
+      </section>
+      <span id="about-scene" aria-hidden="true"></span>
+    </div>
+
+    <section class="section shell capabilities" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="capabilities-heading" data-reveal>
+        <div>
+          <p class="eyebrow">The work behind the work</p>
+          <h2 id="capabilities-title">What I do</h2>
+        </div>
+        <p class="capabilities-lede">From clear API boundaries and tenant isolation to low-level engines that recover gracefully, I build the layers that let products scale without losing their footing.</p>
+      </div>
+      <div class="capability-grid">
+        <div class="capability-list">
+          <article class="capability-item" data-reveal>
+            <span class="capability-index" aria-hidden="true">01</span>
+            <div class="capability-copy">
+              <p class="eyebrow">Backend engineering</p>
+              <h3>The foundation beneath the product.</h3>
+              <p>I design modular APIs, authentication flows, and transactional services with strict boundaries between applications, users, and data. My focus spans schema design, query optimization, secure token lifecycles, and clean fault recovery.</p>
+              <ul class="capability-tags"><li>Go</li><li>gRPC</li><li>PostgreSQL</li><li>OIDC</li><li>JWT</li></ul>
+            </div>
+          </article>
+          <article class="capability-item" data-reveal>
+            <span class="capability-index" aria-hidden="true">02</span>
+            <div class="capability-copy">
+              <p class="eyebrow">Systems + distributed engineering</p>
+              <h3>Close to the wire. Ready for failure.</h3>
+              <p>From network-layer packet processing and concurrent state machines to event-driven messaging, caching, and low-latency native engines, I build systems designed for throughput, memory safety, and clear runtime visibility.</p>
+              <ul class="capability-tags"><li>C++17</li><li>libpcap</li><li>Go</li><li>Kafka</li><li>Redis</li><li>Docker</li></ul>
+            </div>
+          </article>
+        </div>
+        <figure class="capability-visual" data-reveal>
+          <img class="capability-portrait" src="assets/amogh-profile.jpeg" alt="Amogh Dandotiya outdoors" loading="lazy" decoding="async">
+          <figcaption>
+            <p class="eyebrow">A principle I build by</p>
+            <p>&ldquo;Good infrastructure makes complexity disappear without hiding the truth.&rdquo;</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section shell" id="experience" aria-labelledby="experience-title">
+      <p class="eyebrow section-kicker" data-reveal>The path so far</p>
+      <div class="experience-heading" data-reveal>
+        <h2 id="experience-title">Career &amp;<br><span>education</span></h2>
+        <p>Formal computer-science foundations, hands-on backend engineering, hackathon leadership, and a habit of taking systems apart to understand how they really work.</p>
+      </div>
+      <ol class="experience-list">
+        <li data-reveal>
+          <div>
+            <h3>Backend Engineering Intern</h3>
+            <p>WISIT Digital Innovation Labs</p>
+          </div>
+          <p class="experience-date"><time datetime="2025-06">Jun 2025</time> &ndash; <time datetime="2025-08">Aug 2025</time><small>Remote</small></p>
+          <p>Built REST API flows for hotel guest-service requests — creation, status updates, and service-history retrieval — with input validation and structured error handling. Worked on PostgreSQL relational constraints and indexing, plus retry handling and logging for asynchronous notifications.</p>
+        </li>
+        <li data-reveal>
+          <div>
+            <h3>Lead Organiser</h3>
+            <p>StatusCode 2 &middot; MLH-Certified Hackathon</p>
+          </div>
+          <p class="experience-date"><time datetime="2025-08">Aug 2025</time><small>IIIT Kalyani</small></p>
+          <p>Led the organizing team for IIIT Kalyani’s flagship MLH-certified hackathon, overseeing operations, logistics, and team coordination across tracks.</p>
+        </li>
+        <li data-reveal>
+          <div>
+            <h3>B.Tech in Computer Science &amp; Engineering</h3>
+            <p>IIIT Kalyani</p>
+          </div>
+          <p class="experience-date"><time datetime="2023-11">Nov 2023</time> &ndash; <time datetime="2027-07">Jul 2027</time><small>Expected graduation</small></p>
+          <p>Coursework spans data structures &amp; algorithms, operating systems, database management systems, computer networks, and compiler design.</p>
+        </li>
+      </ol>
+
+      <div class="career-highlights" id="achievements" aria-labelledby="achievements-title">
+        <h3 id="achievements-title" data-reveal>Highlights</h3>
+        <ul class="achievement-list">
+          <li data-reveal><strong>Top 10 finalist</strong><span>iRage AlgoArena ’26, out of 455+ participants</span></li>
+          <li data-reveal><strong>2nd place, Hardware Track</strong><span>StatusCode 1 Hackathon</span></li>
+          <li data-reveal><strong>700+ algorithm problems solved</strong><span>LeetCode (1625), CodeChef (3★), Codeforces Specialist (max 1449)</span></li>
+          <li data-reveal><strong>SOF Olympiad state honors</strong><span>Rank 1 in NCO, rank 2 in NSO, and rank 3 in NBTO</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section shell work-showcase" id="projects" aria-labelledby="work-title">
+      <div class="work-stage">
+        <div class="section-heading" data-reveal>
+          <h2 id="work-title">My <span>Work</span></h2>
+          <div class="work-controls" hidden>
+            <button type="button" data-work-direction="-1" aria-label="Previous projects">&#8592;</button>
+            <button type="button" data-work-direction="1" aria-label="Next projects">&#8594;</button>
           </div>
         </div>
-        <div class="profile-card reveal" aria-label="Portrait of Amogh Dandotiya">
-          <div class="portrait"><img src="assets/amogh-profile.jpeg" alt="Amogh Dandotiya" /></div>
-          <div class="profile-caption"><span>AMOGH DANDOTIYA</span><span>KALYANI, IN</span></div>
+        <div class="work-rail" tabindex="0" aria-label="Featured project gallery">
+          <article class="work-card">
+            <a class="project-cover-link" href="https://github.com/wreckx-in-scene/AuthForge" target="_blank" rel="noopener noreferrer" aria-label="View AuthForge repository">
+              <div class="work-cover work-cover-image"><img src="assets/projects/authforge.webp" alt="AuthForge developer console account creation screen" loading="lazy" decoding="async"></div>
+              <span class="project-cover-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="work-details">
+              <p class="eyebrow">Identity infrastructure</p>
+              <h3>AuthForge</h3>
+              <p>A self-hosted identity platform built as five Go services over gRPC with hosted OIDC sign-in (PKCE), Go &amp; TypeScript SDKs, and a developer console. Enforces environment isolation via PostgreSQL RLS, Argon2id hashing, EdDSA/JWKS tokens, and refresh-token reuse detection.</p>
+              <ul class="work-tags"><li>GO</li><li>GRPC</li><li>OIDC</li><li>POSTGRES</li></ul>
+              <a href="https://github.com/wreckx-in-scene/AuthForge" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="work-card">
+            <a class="project-cover-link" href="https://github.com/wreckx-in-scene/GoWallet" target="_blank" rel="noopener noreferrer" aria-label="View GoWallet repository">
+              <div class="work-cover work-cover-image"><img src="assets/projects/gowallet.webp" alt="GoWallet fintech architecture showcase" loading="lazy" decoding="async"></div>
+              <span class="project-cover-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="work-details">
+              <p class="eyebrow">Payments infrastructure</p>
+              <h3>GoWallet</h3>
+              <p>An eight-service digital wallet platform with idempotent transfers, atomic PostgreSQL transactions, deterministic row locking, and integer-paise accounting. Features Kafka transactional outbox relays, DLQ retries, balance reconciliation, and Prometheus–Grafana observability.</p>
+              <ul class="work-tags"><li>GO</li><li>KAFKA</li><li>GRPC</li><li>DOCKER</li></ul>
+              <a href="https://github.com/wreckx-in-scene/GoWallet" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="work-card">
+            <a class="project-cover-link" href="https://github.com/wreckx-in-scene/FlowDPI" target="_blank" rel="noopener noreferrer" aria-label="View FlowDPI repository">
+              <div class="work-cover work-cover-image"><img src="assets/projects/flowdpi.webp" alt="FlowDPI project cover" loading="lazy" decoding="async"></div>
+              <span class="project-cover-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="work-details">
+              <p class="eyebrow">Networking</p>
+              <h3>FlowDPI</h3>
+              <p>A multithreaded C++17 packet inspection engine that tracks five-tuple TCP flows, reassembles out-of-order segments, and extracts TLS SNI across split handshakes. Verified race-free with ThreadSanitizer and fuzzed for 43M+ executions with zero crashes in CI.</p>
+              <ul class="work-tags"><li>C++17</li><li>LIBPCAP</li><li>CMAKE</li></ul>
+              <a href="https://github.com/wreckx-in-scene/FlowDPI" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="work-card">
+            <a class="project-cover-link" href="https://github.com/wreckx-in-scene/orderbook-matching-engine" target="_blank" rel="noopener noreferrer" aria-label="View Orderbook Engine repository">
+              <div class="work-cover work-cover-image"><img src="assets/projects/hft-orderbook.webp" alt="HFT Orderbook project cover" loading="lazy" decoding="async"></div>
+              <span class="project-cover-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="work-details">
+              <p class="eyebrow">Market infrastructure</p>
+              <h3>Orderbook Engine</h3>
+              <p>A C++17 price-time priority matching engine bridged to Go via cgo, supporting BBO snapshots and L3 depth with fixed-point arithmetic. Replays 5,000 messages at ~77K msg/s (1,038 trades), feeds InfluxDB/Grafana analytics, and passes 411/411 ASan/UBSan tests.</p>
+              <ul class="work-tags"><li>C++17</li><li>GO / CGO</li><li>INFLUXDB</li></ul>
+              <a href="https://github.com/wreckx-in-scene/orderbook-matching-engine" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="work-card">
+            <a class="project-cover-link" href="https://github.com/wreckx-in-scene/Vector-DB" target="_blank" rel="noopener noreferrer" aria-label="View VectorDB repository">
+              <div class="work-cover work-cover-image"><img src="assets/projects/vectordb.webp" alt="VectorDB cover showing HNSW search and the local RAG pipeline" loading="lazy" decoding="async"></div>
+              <span class="project-cover-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="work-details">
+              <p class="eyebrow">Search and storage</p>
+              <h3>VectorDB</h3>
+              <p>A C++ vector search engine with Go bindings and HNSW graph indexing for 768-dimensional embeddings, benchmarked against KD-Trees across Cosine and Euclidean metrics. Includes a local Ollama RAG pipeline that streams contextual answers over REST.</p>
+              <ul class="work-tags"><li>C++</li><li>GO</li><li>HNSW</li><li>OLLAMA</li></ul>
+              <a href="https://github.com/wreckx-in-scene/Vector-DB" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">&#8599;</span></a>
+            </div>
+          </article>
+          <article class="work-card work-more">
+            <h3>Explore the archive</h3>
+            <a class="button filled" href="myworks/">See all work &#8594;</a>
+          </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="about section shell" id="about">
-        <h2 class="reveal">A bit about<br />who I am.</h2>
-        <div class="about-grid">
-          <div class="about-copy panel reveal"><p>I’m Amogh Dandotiya, a Computer Science and Engineering student at the Indian Institute of Information Technology, Kalyani. I focus on backend engineering, distributed systems, and the infrastructure that keeps products dependable.</p><p>During my backend internship at WISIT Digital Innovation Labs, I worked on REST APIs, PostgreSQL models, and asynchronous notification workflows for a hospitality SaaS product.</p></div>
-          <div class="stats reveal"><article class="panel"><strong>700+</strong><span>PROBLEMS SOLVED</span></article><article class="panel"><strong>7</strong><span>PROJECTS SHIPPED</span></article><article class="panel"><strong>IIIT</strong><span>KALYANI · CSE</span></article></div>
+    <section class="stack-section" id="skills" aria-labelledby="stack-title">
+      <div class="stack-planet" aria-hidden="true"></div>
+      <video class="stack-video" preload="none" muted loop playsinline aria-hidden="true">
+        <source src="assets/stack-background.webm" type="video/webm">
+      </video>
+      <div class="stack-content shell">
+        <h2 id="stack-title" data-reveal>Tech stack</h2>
+        <div class="stack-wall">
+          <ul class="stack-row" data-reveal>
+            <li><a href="https://go.dev/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/go/go-original-wordmark.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Go</span></a></li>
+            <li><a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>C++</span></a></li>
+            <li><a href="https://www.python.org/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Python</span></a></li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>JavaScript</span></a></li>
+            <li><a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>TypeScript</span></a></li>
+            <li><a href="https://react.dev/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>React</span></a></li>
+            <li><a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Node.js</span></a></li>
+            <li><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>FastAPI</span></a></li>
+            <li><a href="https://grpc.io/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/grpc/grpc-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>gRPC</span></a></li>
+            <li><a href="https://cmake.org/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cmake/cmake-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>CMake</span></a></li>
+          </ul>
+          <ul class="stack-row" data-reveal>
+            <li><a href="https://www.postgresql.org/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>PostgreSQL</span></a></li>
+            <li><a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>MySQL</span></a></li>
+            <li><a href="https://www.mongodb.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>MongoDB</span></a></li>
+            <li><a href="https://redis.io/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/redis/redis-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Redis</span></a></li>
+            <li><a href="https://kafka.apache.org/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apachekafka/apachekafka-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Kafka</span></a></li>
+            <li><a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Docker</span></a></li>
+            <li><a href="https://kubernetes.io/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kubernetes/kubernetes-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Kubernetes</span></a></li>
+            <li><a href="https://github.com/features/actions" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>GitHub Actions</span></a></li>
+          </ul>
+          <ul class="stack-row" data-reveal>
+            <li><a href="https://prometheus.io/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/prometheus/prometheus-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Prometheus</span></a></li>
+            <li><a href="https://grafana.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/grafana/grafana-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Grafana</span></a></li>
+            <li><a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Git</span></a></li>
+            <li><a href="https://ollama.com/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/ollama.svg" width="30" height="30" alt="" loading="lazy" decoding="async"><span>Ollama</span></a></li>
+          </ul>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="skills section shell" id="skills">
-        <h2 class="reveal">What I work with.</h2>
-        <div class="skill-board reveal">
-          <article><h3>Languages</h3><ul><li>Go</li><li>C++</li><li>Python</li><li>SQL</li><li>TypeScript</li></ul></article>
-          <article><h3>Backend</h3><ul><li>gRPC</li><li>FastAPI</li><li>REST APIs</li><li>OIDC / OAuth</li></ul></article>
-          <article><h3>Data</h3><ul><li>PostgreSQL</li><li>Redis</li><li>MongoDB</li><li>Kafka</li></ul></article>
-          <article><h3>DevOps</h3><ul><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Prometheus</li></ul></article>
-          <article><h3>Concepts</h3><ul><li>System Design</li><li>Concurrency</li><li>Idempotency</li><li>Networking</li></ul></article>
-          <div class="exploring"><span>CURRENTLY EXPLORING</span><b>Distributed systems</b><b>Database internals</b></div>
-        </div>
-      </section>
+    <nav class="shell closing-actions" aria-label="Play or get in touch" data-reveal>
+      <a href="play/">Play with me <span aria-hidden="true">&#8594;</span></a>
+      <a class="closing-hire" href="https://www.linkedin.com/in/amogh-dandotiya-b42566289" target="_blank" rel="noopener noreferrer">Hire me <span aria-hidden="true">&#8594;</span></a>
+    </nav>
+  </main>
 
-      <section class="projects section shell" id="projects">
-        <h2 class="reveal">Things I’ve built.</h2>
-        <div class="project-grid">
-          <article class="project featured reveal"><header>PROCESS_0x01 <span>●</span></header><div><h3>AuthForge</h3><p>A self-hosted authentication platform with five Go services, hosted OIDC sign-in, PKCE, and environment-level data isolation.</p><div class="tags"><b>GO</b><b>GRPC</b><b>OIDC</b><b>POSTGRES</b></div><a href="https://github.com/wreckx-in-scene/AuthForge" target="_blank" rel="noreferrer">VIEW REPOSITORY →</a></div></article>
-          <article class="project reveal"><header>PROCESS_0x02 <span>●</span></header><div><h3>GoWallet</h3><p>An eight-service fintech payments platform with idempotent transfers, Kafka outbox events, and observability.</p><div class="tags"><b>GO</b><b>KAFKA</b><b>GRPC</b><b>DOCKER</b></div><a href="https://github.com/wreckx-in-scene/GoWallet" target="_blank" rel="noreferrer">VIEW REPOSITORY →</a></div></article>
-          <article class="project reveal"><header>PROCESS_0x03 <span>●</span></header><div><h3>FlowDPI</h3><p>A multithreaded C++17 packet inspection engine with TCP stream reassembly and TLS SNI classification.</p><div class="tags"><b>C++17</b><b>LIBPCAP</b><b>CMAKE</b></div><a href="https://github.com/wreckx-in-scene/FlowDPI" target="_blank" rel="noreferrer">VIEW REPOSITORY →</a></div></article>
-          <article class="project reveal"><header>PROCESS_0x04 <span>●</span></header><div><h3>Orderbook Engine</h3><p>A matching-engine project exploring market infrastructure and high-performance order processing.</p><div class="tags"><b>SYSTEMS</b><b>FINTECH</b></div><a href="https://github.com/wreckx-in-scene/orderbook-matching-engine" target="_blank" rel="noreferrer">VIEW REPOSITORY →</a></div></article>
-          <article class="project reveal"><header>PROCESS_0x05 <span>●</span></header><div><h3>GoVM</h3><p>A virtual-machine project implemented in Go.</p><div class="tags"><b>GO</b><b>RUNTIME</b></div><a href="https://github.com/wreckx-in-scene/GoVM" target="_blank" rel="noreferrer">VIEW REPOSITORY →</a></div></article>
-          <article class="project reveal"><header>PROCESS_0x06 <span>●</span></header><div><h3>Vector DB</h3><p>A database project focused on vector search and information retrieval.</p><div class="tags"><b>DATABASES</b><b>RETRIEVAL</b></div><a href="https://github.com/wreckx-in-scene/Vector-DB" target="_blank" rel="noreferrer">VIEW REPOSITORY →</a></div></article>
-        </div>
-      </section>
-
-      <section class="contact section shell" id="contact">
-        <div class="contact-copy reveal"><h2>Let’s get<br />in touch.</h2><p>Got a backend project, internship opportunity, or systems problem to solve? Reach out.</p><a href="mailto:amoghdandotiya123@gmail.com">↗ EMAIL</a><a href="https://github.com/wreckx-in-scene" target="_blank" rel="noreferrer">↗ GITHUB</a><a href="https://www.linkedin.com/in/amogh-dandotiya-b42566289" target="_blank" rel="noreferrer">↗ LINKEDIN</a></div>
-        <form class="contact-form reveal" action="mailto:amoghdandotiya123@gmail.com" method="post" enctype="text/plain"><label>NAME<input name="name" placeholder="Your name" required /></label><label>EMAIL<input name="email" type="email" placeholder="you@example.com" required /></label><label class="wide">SUBJECT<input name="subject" placeholder="What's this about?" /></label><label class="wide">MESSAGE<textarea name="message" placeholder="Your message..." required></textarea></label><button type="submit">SEND MESSAGE →</button></form>
-      </section>
-    </main>
-    <footer class="footer"><div class="shell"><div><strong>AMOGH<span>.SYS</span></strong><small>© 2026 Amogh Dandotiya. All rights reserved.</small></div><a href="../index.html">LINK HUB</a><a href="https://github.com/wreckx-in-scene" target="_blank" rel="noreferrer">GITHUB</a></div></footer>
-    <script src="script.js"></script>
-  </body>
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Amogh Dandotiya</h2>
+    <div class="contact-grid">
+      <dl class="contact-block">
+        <dt>Email</dt>
+        <dd><a href="mailto:amoghdandotiya123@gmail.com">amoghdandotiya123@gmail.com</a></dd>
+        <dt>Location</dt>
+        <dd>IIIT Kalyani, India</dd>
+      </dl>
+      <div class="contact-block">
+        <h3>Social &amp; Coding</h3>
+        <ul>
+          <li><a href="https://github.com/wreckx-in-scene" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">&#8599;</span></a></li>
+          <li><a href="https://www.linkedin.com/in/amogh-dandotiya-b42566289" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&#8599;</span></a></li>
+          <li><a href="https://leetcode.com/u/wreckx_26/" target="_blank" rel="noopener noreferrer">LeetCode <span aria-hidden="true">&#8599;</span></a></li>
+          <li><a href="https://codeforces.com/profile/wreckx_26" target="_blank" rel="noopener noreferrer">Codeforces <span aria-hidden="true">&#8599;</span></a></li>
+          <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=amoghdandotiya123@gmail.com" target="_blank" rel="noopener noreferrer">Gmail <span aria-hidden="true">&#8599;</span></a></li>
+        </ul>
+      </div>
+      <div class="contact-block contact-credit">
+        <p>&copy; 2026 <span>Amogh Dandotiya</span></p>
+        <a href="#home">Back to top <span aria-hidden="true">&#8593;</span></a>
+      </div>
+    </div>
+  </footer>
+  <script defer src="showcase.js?v=2"></script>
+</body>
 </html>
